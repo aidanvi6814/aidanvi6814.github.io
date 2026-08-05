@@ -1,611 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>Ali Avcı | FP&A, Business Intelligence & Applied AI</title>
-
-  <meta
-    name="description"
-    content="Portfolio of Ali Avcı — FP&A, business intelligence, financial analytics, reporting automation and applied AI projects."
-  >
-
-  <link
-    rel="canonical"
-    href="https://aliavci-work.github.io/"
-  >
-
-  <link
-    rel="alternate"
-    hreflang="en"
-    href="https://aliavci-work.github.io/"
-  >
-
-  <link
-    rel="alternate"
-    hreflang="tr"
-    href="https://aliavci-work.github.io/tr/"
-  >
-
-  <style>
-    :root {
-      --background: #f5f7fa;
-      --surface: #ffffff;
-      --text: #172033;
-      --muted: #5e6b7e;
-      --primary: #155eef;
-      --primary-dark: #0f46b8;
-      --border: #dfe5ec;
-      --tag: #eaf1ff;
-      --max-width: 1120px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(92%, var(--max-width));
-      margin: 0 auto;
-    }
-
-    header {
-      background: rgba(255, 255, 255, 0.96);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    nav {
-      min-height: 72px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .brand {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 24px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .nav-links a:hover {
-      color: var(--primary);
-    }
-
-    .language-switch {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 6px 10px;
-      font-size: 0.85rem;
-      background: var(--surface);
-    }
-
-    .language-switch a {
-      color: var(--muted);
-    }
-
-    .language-switch a:hover {
-      color: var(--primary);
-    }
-
-    .language-switch strong {
-      color: var(--primary);
-    }
-
-    .hero {
-      padding: 110px 0 90px;
-    }
-
-    .eyebrow {
-      color: var(--primary);
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      max-width: 850px;
-      font-size: clamp(2.6rem, 7vw, 5.5rem);
-      line-height: 1.04;
-      letter-spacing: -0.05em;
-      margin-bottom: 26px;
-    }
-
-    .hero-description {
-      max-width: 760px;
-      font-size: 1.2rem;
-      color: var(--muted);
-      margin-bottom: 34px;
-    }
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 13px 21px;
-      border-radius: 8px;
-      font-weight: 700;
-      border: 1px solid var(--primary);
-      transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        border-color 0.2s ease;
-    }
-
-    .button-primary {
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    .button-primary:hover {
-      background: var(--primary-dark);
-      border-color: var(--primary-dark);
-    }
-
-    .button-secondary {
-      background: transparent;
-      color: var(--primary);
-    }
-
-    .button-secondary:hover {
-      background: var(--tag);
-    }
-
-    .button-light {
-      background: transparent;
-      color: #ffffff;
-      border-color: #ffffff;
-    }
-
-    .button-light:hover {
-      background: #ffffff;
-      color: var(--text);
-    }
-
-    section {
-      padding: 80px 0;
-    }
-
-    .section-heading {
-      margin-bottom: 36px;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      margin-bottom: 10px;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      max-width: 720px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px;
-    }
-
-    .card h3 {
-      margin-bottom: 12px;
-      font-size: 1.3rem;
-    }
-
-    .card p {
-      color: var(--muted);
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 20px;
-    }
-
-    .tag {
-      background: var(--tag);
-      color: var(--primary-dark);
-      border-radius: 999px;
-      padding: 6px 11px;
-      font-size: 0.82rem;
-      font-weight: 700;
-    }
-
-    .project-card {
-      display: flex;
-      flex-direction: column;
-      min-height: 290px;
-    }
-
-    .project-type {
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.9rem;
-      margin-bottom: 12px;
-    }
-
-    .project-card .tags {
-      margin-top: auto;
-      padding-top: 24px;
-    }
-
-    .contact-box {
-      background: var(--text);
-      color: #ffffff;
-      border-radius: 18px;
-      padding: 48px;
-    }
-
-    .contact-box p {
-      color: #cbd5e1;
-      max-width: 720px;
-      margin: 14px 0 26px;
-    }
-
-    footer {
-      padding: 32px 0;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 820px) {
-      .nav-links {
-        display: none;
-      }
-
-      .nav-right {
-        gap: 10px;
-      }
-
-      .hero {
-        padding: 80px 0 60px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 60px 0;
-      }
-
-      .contact-box {
-        padding: 30px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desko - Turn Any Spare Phone Into an Always-On Desk Dashboard</title>
+    <meta name="description" content="Desko transforms a spare phone into a stunning desk dashboard with music lyrics, PC vitals, git status, clock, and Pomodoro timer. Download for Windows free.">
+    <meta name="keywords" content="Desko, desk dashboard, spare phone dashboard, PC vitals monitor, Pomodoro timer, music lyrics display, git status dashboard, Windows app">
+    <meta property="og:title" content="Desko - Turn Any Spare Phone Into an Always-On Desk Dashboard">
+    <meta property="og:description" content="Music with karaoke lyrics, live PC vitals, git status, a beautiful clock, and Pomodoro timer — all pushed from your PC to any old phone on WiFi.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a2e;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0f0f23;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #16213e;
+            margin-top: 36px;
+            margin-bottom: 14px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 6px;
+        }
+        p {
+            font-size: 1.05rem;
+            margin-bottom: 16px;
+        }
+        ul, ol {
+            padding-left: 24px;
+            margin-bottom: 18px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 1.02rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #0f3460;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 14px 32px;
+            border-radius: 40px;
+            box-shadow: 0 4px 12px rgba(15,52,96,0.3);
+            transition: background 0.2s, transform 0.1s;
+            margin: 6px 0;
+        }
+        .badge:hover {
+            background: #1a5276;
+            transform: scale(1.02);
+        }
+        .badge-secondary {
+            background: #e94560;
+            box-shadow: 0 4px 12px rgba(233,69,96,0.3);
+        }
+        .badge-secondary:hover {
+            background: #d63850;
+        }
+        .badge-small {
+            font-size: 0.95rem;
+            padding: 8px 18px;
+            display: inline-block;
+            margin: 4px 2px;
+        }
+        .shields {
+            margin: 16px 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .shields img {
+            height: 24px;
+        }
+        .cta-row {
+            text-align: center;
+            margin: 24px 0;
+        }
+        .note-box {
+            background: #f1f3f5;
+            padding: 16px 20px;
+            border-radius: 10px;
+            border-left: 4px solid #0f3460;
+            margin: 18px 0;
+        }
+        .note-box p {
+            margin-bottom: 0;
+        }
+        .video-link {
+            background: #fef9ef;
+            padding: 14px 18px;
+            border-radius: 10px;
+            border-left: 4px solid #e94560;
+            margin: 18px 0;
+        }
+        .video-link a {
+            color: #e94560;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #e0e6ed;
+            margin: 30px 0;
+        }
+        .footer-links {
+            margin-top: 30px;
+            font-size: 0.95rem;
+            color: #4a5568;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 16px;
+            }
+            h1 {
+                font-size: 1.7rem;
+                flex-wrap: wrap;
+            }
+        }
+    </style>
 </head>
-
 <body>
-  <header>
-    <nav class="container">
-      <a
-        class="brand"
-        href="/"
-      >
-        Ali Avcı
-      </a>
+<div class="container">
 
-      <div class="nav-right">
-        <div class="nav-links">
-          <a href="#expertise">Expertise</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
+    <h1>📱 Desko – Turn Any Spare Phone Into an Always-On Desk Dashboard</h1>
 
-        <div
-          class="language-switch"
-          aria-label="Language selection"
-        >
-          <strong>EN</strong>
-          <span>|</span>
-          <a href="/tr/">TR</a>
-        </div>
-      </div>
-    </nav>
-  </header>
+    <p style="font-size:1.15rem; color:#2d3748;">Music with karaoke lyrics · live PC vitals · git status · a clock that actually looks good · a Pomodoro timer, pushed from your PC to any old phone on your WiFi.</p>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">
-          FP&A · Business Intelligence · Automation · Applied AI
-        </p>
-
-        <h1>
-          Turning financial and operational data into decisions.
-        </h1>
-
-        <p class="hero-description">
-          I am an FP&A and business intelligence professional focused on
-          financial planning, budgeting, forecasting, management reporting,
-          financial analytics, Power BI solutions, reporting automation and
-          applied artificial intelligence.
-        </p>
-
-        <div class="buttons">
-          <a
-            class="button button-primary"
-            href="#projects"
-          >
-            View selected work
-          </a>
-
-          <a
-            class="button button-secondary"
-            href="https://www.linkedin.com/in/aliavcii/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Connect on LinkedIn
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="expertise">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Areas of expertise</h2>
-
-          <p>
-            A combination of finance, analytics and technology used to solve
-            real planning, reporting and decision-support problems.
-          </p>
-        </div>
-
-        <div class="grid">
-          <article class="card">
-            <h3>Financial Planning & Analysis</h3>
-
-            <p>
-              Budgeting, forecasting, cost planning, cash-flow analysis,
-              actual-versus-plan reporting, inventory control, variance
-              analysis and product- and sales-level profitability reporting.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Business Intelligence</h3>
-
-            <p>
-              Power BI dashboards, semantic models, DAX measures, interactive
-              analysis and executive decision-support reporting.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Reporting Automation</h3>
-
-            <p>
-              Python, SQL and Excel-based workflows that reduce manual work,
-              improve reporting consistency and automate recurring operational
-              communication.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Applied Artificial Intelligence</h3>
-
-            <p>
-              AI evaluation, workflow design, analytical judgment and practical
-              applications of artificial intelligence in business processes.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Selected projects</h2>
-
-          <p>
-            Case studies focus on the business problem, analytical approach,
-            implementation, decision-support value and measurable outcome.
-          </p>
-        </div>
-
-        <div class="grid">
-          <article class="card project-card">
-            <p class="project-type">
-              Business Intelligence
-            </p>
-
-            <h3>
-              Executive Production and Sales Performance Dashboard
-            </h3>
-
-            <p>
-              A multi-page Power BI reporting solution designed to monitor
-              production, commissions, sales performance, conversion rates,
-              targets and operational risks.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Power BI</span>
-              <span class="tag">DAX</span>
-              <span class="tag">Data Modeling</span>
-              <span class="tag">Management Reporting</span>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <p class="project-type">
-              Automation
-            </p>
-
-            <h3>
-              Automated Operational Reporting Workflows
-            </h3>
-
-            <p>
-              Python and SQL workflows that generate structured Excel reports
-              and distribute scheduled operational updates automatically.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Excel</span>
-              <span class="tag">Email Automation</span>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <p class="project-type">
-              FP&A
-            </p>
-
-            <h3>
-              Target versus Actual Performance Reporting
-            </h3>
-
-            <p>
-              Financial and operational performance reporting designed to
-              compare targets with actual results across periods, business
-              units and product categories.
-            </p>
-
-            <div class="tags">
-              <span class="tag">FP&A</span>
-              <span class="tag">Power BI</span>
-              <span class="tag">Variance Analysis</span>
-              <span class="tag">Forecasting</span>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <p class="project-type">
-              Applied AI
-            </p>
-
-            <h3>
-              Artificial Intelligence Projects
-            </h3>
-
-            <p>
-              Applied AI and model-evaluation work focused on practical
-              business use cases, quality assessment and structured analytical
-              judgment.
-            </p>
-
-            <div class="tags">
-              <span class="tag">AI Evaluation</span>
-              <span class="tag">Workflow Design</span>
-              <span class="tag">Business Applications</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-        <div class="section-heading">
-          <h2>About</h2>
-
-          <p>
-            I combine finance experience with business intelligence,
-            automation and data analysis to build planning and reporting
-            systems that help teams understand performance, control costs,
-            manage operational risks and take informed action.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <h2>Let’s connect</h2>
-
-          <p>
-            I am interested in international opportunities across FP&A,
-            business intelligence, financial analytics, reporting automation
-            and applied AI.
-          </p>
-
-          <div class="buttons">
-            <a
-              class="button button-primary"
-              href="https://www.linkedin.com/in/aliavcii/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Connect on LinkedIn
-            </a>
-
-            <a
-              class="button button-light"
-              href="mailto:aliavci@workmail.com"
-            >
-              aliavci@workmail.com
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      © 2026 Ali Avcı. Portfolio under development.
+    <div class="shields">
+        <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
+        <img src="https://img.shields.io/badge/Windows-full-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows full">
+        <img src="https://img.shields.io/badge/macOS%20%2F%20Linux-partial-999?style=flat-square&logo=apple&logoColor=white" alt="macOS / Linux partial">
+        <img src="https://img.shields.io/badge/frontend-vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Frontend vanilla JS">
     </div>
-  </footer>
+
+    <div class="video-link">
+        🎬 Watch the demo on LinkedIn: <a href="https://www.linkedin.com/posts/abhxy_opensource-sideproject-devtool-activity-7489742414908383232-9oQ8" target="_blank">See Desko in action →</a>
+    </div>
+
+    <div class="cta-row">
+        <a href="https://github.com/aidanvi6814/Desko/releases" class="badge badge-secondary">⬇️ Download Desko for Windows</a>
+    </div>
+
+    <h2>🚀 What Is Desko?</h2>
+    <p>Desko is a free desktop app that turns an old phone, tablet, or even a second monitor into a beautiful, always-on dashboard for your desk. Simply install Desko on your Windows PC, connect your spare device to the same WiFi network, and you'll see:</p>
+    <ul>
+        <li>🎵 <strong>Music lyrics</strong> – synced karaoke-style display for whatever you're playing</li>
+        <li>💻 <strong>Live PC vitals</strong> – CPU, RAM, disk usage, network stats</li>
+        <li>📂 <strong>Git status</strong> – quick view of your current repos, branches, and changes</li>
+        <li>⏰ <strong>Minimalist clock</strong> – clean, easy-to-read time display</li>
+        <li>🍅 <strong>Pomodoro timer</strong> – focus sessions you can start from your PC</li>
+    </ul>
+    <p>No complicated setup, no coding required. Just run the app, open the link on your phone, and you're done.</p>
+
+    <h2>🖥️ System Requirements</h2>
+    <ul>
+        <li><strong>Computer:</strong> Windows 10 or 11 (64-bit). Partial support for macOS and Linux.</li>
+        <li><strong>Second device:</strong> Any phone, tablet, or computer with a modern web browser (Chrome, Safari, Edge, Firefox).</li>
+        <li><strong>Network:</strong> Both devices on the same WiFi network.</li>
+        <li><strong>Python:</strong> Not required for end users — the download includes everything.</li>
+    </ul>
+
+    <h2>📥 How to Download and Install Desko (Windows)</h2>
+    <div class="note-box">
+        <p><strong>☝️ One simple step:</strong> Visit this link to download the application.</p>
+    </div>
+    <ol>
+        <li>Click the large <strong>"Download Desko for Windows"</strong> button at the top or bottom of this page.</li>
+        <li>Your browser will take you to the Desko releases page on GitHub.</li>
+        <li>Look for the latest release (usually at the top). Click the file named <code>Desko‑Setup‑x.x.x.exe</code> or similar.</li>
+        <li>Once downloaded, double‑click the <code>.exe</code> file to run the installer.</li>
+        <li>Follow the on‑screen instructions (choose your installation folder, accept defaults).</li>
+        <li>After installation, launch Desko from your Start Menu or desktop shortcut.</li>
+    </ol>
+
+    <div class="cta-row">
+        <a href="https://github.com/aidanvi6814/Desko/releases" class="badge">⬇️ Download Desko for Windows</a>
+    </div>
+
+    <h2>📱 How to Set Up Your Desk Dashboard</h2>
+    <ol>
+        <li>Make sure your PC and your spare phone/tablet are connected to the same WiFi network.</li>
+        <li>Open Desko on your PC. A small window will appear with a URL and a QR code (for example: <code>http://192.168.1.42:5000</code>).</li>
+        <li>On your phone, open the camera app and scan the QR code, or type the URL into your browser.</li>
+        <li>Your phone will load the full dashboard — music lyrics, vitals, clock, git status, and Pomodoro timer — all in real time.</li>
+        <li>Keep your phone plugged in and set to never sleep (or use a cheap stand). You now have a dedicated desk dashboard!</li>
+    </ol>
+
+    <h2>✨ Features at a Glance</h2>
+    <ul>
+        <li><strong>🎤 Karaoke‑style music lyrics</strong> – Displays current song lyrics in sync with your media player (supports Spotify, Windows Media Player, and more).</li>
+        <li><strong>📊 Real‑time PC vitals</strong> – CPU load, RAM usage, disk space, network activity — updated every second.</li>
+        <li><strong>🔀 Git status viewer</strong> – See your active repositories, current branch, uncommitted changes, and recent commits.</li>
+        <li><strong>⏱️ Pomodoro timer</strong> – Start, pause, and reset focus sessions from your PC; the timer shows on your phone.</li>
+        <li><strong>🕰️ Elegant clock</strong> – Clean, customizable clock face with date and optional 12/24‑hour format.</li>
+        <li><strong>🌐 No cloud required</strong> – Everything stays on your local network. No data leaves your home.</li>
+    </ul>
+
+    <h2>❓ Frequently Asked Questions</h2>
+    <p><strong>Do I need to install anything on my phone?</strong><br>No. Your phone only needs a web browser. Desko runs entirely on your PC and serves the dashboard as a web page.</p>
+    <p><strong>Can I use Desko on a tablet or a second monitor?</strong><br>Yes. Any device with a web browser works — including iPads, Android tablets, or even another computer.</p>
+    <p><strong>Is Desko free?</strong><br>Yes, Desko is open source and completely free to use.</p>
+    <p><strong>Will it work on macOS or Linux?</strong><br>Partial support is available. Windows provides the full experience, but macOS and Linux users can run the Python source directly.</p>
+
+    <hr>
+
+    <div class="footer-links">
+        <p>Keywords: spare phone dashboard, desk dashboard, PC vitals monitor, music lyrics display, git status dashboard, Pomodoro timer app, Windows dashboard tool, always-on display, second screen dashboard, local network dashboard.</p>
+    </div>
+
+</div>
 </body>
 </html>
